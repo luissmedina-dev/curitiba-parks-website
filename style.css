@@ -1,0 +1,150 @@
+body{
+    margin: 0;
+    font-size: 17px;
+    font-family: sans-serif;
+    color: #666;
+    line-height: 2;
+    text-align: justify;
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)),
+    url("img/jardim_botanico_foto_rdziura-0424.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-color: #000;
+}
+
+h1{
+    font-size: 30px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+img {
+    width: 380px;
+    border-radius: 30px;
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.5);
+    transition: 0.4s;
+    object-fit: cover;
+    height: 250px;
+}
+
+img:hover{
+    transform: scale(1.03);
+}
+.titulo {
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+    color: #FFF;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h2 {
+    color: #FFF;
+    font-size: 20px;
+}
+
+.parques p {
+    color: #FFF;
+    font-size: 15px;
+}
+
+.parque{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 10%;
+}
+
+.parques{
+    margin-top: 100px;
+}
+
+.parque:nth-child(odd){
+    background-color: #111;
+}
+
+.parque:nth-child(even){
+    background-color: #1b1b1b;
+}
+
+.parque:nth-child(even){
+    flex-direction: row-reverse;
+}
+
+.texto{
+    max-width: 600px;
+}
+
+.texto a{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 24px;
+    background-color: rgb(1, 67, 1);
+    color: #FFF;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.texto a:hover{
+    background-color: #388E3C;
+    transform: translateY(-3px);
+}
+
+.pagina-parque{
+    min-height: 100vh;
+    padding: 80px 20px;
+    background-color: #111;
+    color: #FFF;
+}
+
+.conteudo-parque{
+    max-width: 1000px;
+    margin: auto;
+}
+
+.conteudo-parque h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.conteudo-parque img{
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 0 auto 40px;
+    border-radius: 20px;
+}
+
+.voltar{
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 24px;
+    background-color: rgb(1, 67, 1);
+    color: #FFF;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.voltar:hover{
+    background-color: #388E3C;
+}
+
+iframe{
+    width: 100%;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.4);
+}
+
+html{
+    scroll-behavior: smooth;
+}
